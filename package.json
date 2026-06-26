@@ -1,0 +1,37 @@
+{
+  "name": "clipnest",
+  "version": "0.1.0",
+  "description": "A fast local tray clipboard history tool for Windows.",
+  "author": "22978",
+  "license": "MIT",
+  "main": "src/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win portable"
+  },
+  "dependencies": {
+    "sql.js": "^1.10.3"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "local.clipnest",
+    "productName": "ClipNest",
+    "files": [
+      "src/**/*",
+      "package.json",
+      "node_modules/sql.js/dist/**/*"
+    ],
+    "directories": {
+      "output": "outputs/dist"
+    },
+    "win": {
+      "target": "portable",
+      "signAndEditExecutable": false
+    }
+  }
+}

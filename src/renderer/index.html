@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClipNest 剪贴板历史</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="search-row">
+        <input id="searchInput" type="search" placeholder="搜索剪贴板历史..." autocomplete="off" autofocus>
+        <span id="countLabel">0</span>
+      </header>
+      <section id="clipList" class="clip-list" aria-label="剪贴板历史"></section>
+      <footer class="footer">
+        <span>Enter 复制</span>
+        <span>Esc 隐藏</span>
+        <span>Ctrl+F 收藏</span>
+      </footer>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
